@@ -1,0 +1,33 @@
+﻿# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# User documents and generated data
+uploads/
+storage/*.json
+reports/*
+!reports/.gitkeep
+
+# Temporary development files
+test.txt
+debug_contract_comparison.py
+
+# Local sample contract and manual live API tests
+sample_service_agreement.docx
+live_obligation_groq.py
+live_obligation_gemini.py
+
+# Local development scripts not intended for publication
+create_sample_contract.py
+test_groq.py
